@@ -1,13 +1,14 @@
 import type { Metadata, Viewport } from 'next'
-import { Syne, DM_Sans, JetBrains_Mono } from 'next/font/google'
+import { Fraunces, Inter, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
 import ConditionalLayout from '@/components/layout/ConditionalLayout'
 import JsonLd from '@/components/seo/JsonLd'
 import { siteConfig } from '@/lib/site'
 import { organizationSchema, websiteSchema } from '@/lib/seo'
 
-const syne = Syne({ subsets: ['latin'], weight: ['500', '600', '700', '800'], variable: '--font-syne', display: 'swap' })
-const dmSans = DM_Sans({ subsets: ['latin'], weight: ['300', '400', '500', '600'], variable: '--font-dm', display: 'swap' })
+// Variable names kept (--font-syne = display serif, --font-dm = body sans) so every page picks up the new type.
+const syne = Fraunces({ subsets: ['latin'], style: ['normal', 'italic'], axes: ['opsz', 'SOFT'], variable: '--font-syne', display: 'swap' })
+const dmSans = Inter({ subsets: ['latin'], variable: '--font-dm', display: 'swap' })
 const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-mono', display: 'swap' })
 
 export const metadata: Metadata = {
@@ -42,8 +43,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#FFFFFF',
-  colorScheme: 'dark',
+  themeColor: '#F6F3EC',
+  colorScheme: 'light',
   width: 'device-width',
   initialScale: 1,
 }

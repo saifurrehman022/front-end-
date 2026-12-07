@@ -12,8 +12,8 @@ const config: Config = {
         cyan: { DEFAULT: 'rgb(var(--cyan) / <alpha-value>)', 2: 'rgb(var(--cyan-2) / <alpha-value>)' },
       },
       fontFamily: {
-        syne: ['var(--font-syne)', 'Syne', 'sans-serif'],
-        dm: ['var(--font-dm)', 'DM Sans', 'sans-serif'],
+        syne: ['var(--font-syne)', 'Georgia', 'serif'],
+        dm: ['var(--font-dm)', 'system-ui', 'sans-serif'],
         mono: ['var(--font-mono)', 'JetBrains Mono', 'monospace'],
       },
       borderRadius: { pill: '9999px' },

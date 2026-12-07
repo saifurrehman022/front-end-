@@ -9,11 +9,11 @@ export default function Icon() {
       <div
         style={{
           width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center',
-          background: '#07080B', borderRadius: 16, border: '2px solid #E8B44A',
-          color: '#E8B44A', fontSize: 40, fontWeight: 800, fontFamily: 'sans-serif',
+          background: '#1A1814', borderRadius: 16,
+          color: '#F6F3EC', fontSize: 40, fontStyle: 'italic', fontFamily: 'serif',
         }}
       >
-        E
+        S
       </div>
     ),
     size,

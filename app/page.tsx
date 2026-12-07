@@ -1,42 +1,44 @@
 import type { Metadata } from 'next'
-import Hero from '@/components/sections/Hero'
-import TechMarquee from '@/components/sections/TechMarquee'
-import StatsBar from '@/components/sections/StatsBar'
-import TrackRecord from '@/components/sections/TrackRecord'
-import ShowreelSection from '@/components/sections/ShowreelSection'
-import ServicesGrid from '@/components/sections/ServicesGrid'
-import RoboticsSection from '@/components/sections/RoboticsSection'
-import ProjectsSection from '@/components/sections/ProjectsSection'
-import WhyUsSection from '@/components/sections/WhyUsSection'
-import ProcessSection from '@/components/sections/ProcessSection'
-import BlogPreview from '@/components/sections/BlogPreview'
-import FaqSection from '@/components/sections/FaqSection'
-import CTASection from '@/components/sections/CTASection'
-import { homeFaqs } from '@/lib/content'
+import {
+  PortfolioHero, WorkIndex, WebsitesList, Capabilities, Experience, Toolkit, ContactBlock,
+} from '@/components/portfolio/Sections'
+import JsonLd from '@/components/seo/JsonLd'
 import { pageMetadata } from '@/lib/seo'
 import { siteConfig } from '@/lib/site'
+import { profile, education } from '@/lib/portfolio'
+
+const title = `${profile.name} — ${profile.role}`
+const description =
+  'AI Engineer and Software Engineer building LLM apps, AI agents, RAG, generative video pipelines, full-stack websites and Shopify stores. 30+ projects, 100% Job Success, 5.0 rating.'
 
 export const metadata: Metadata = {
-  ...pageMetadata({ title: siteConfig.title, description: siteConfig.description, path: '/' }),
-  title: { absolute: siteConfig.title },
+  ...pageMetadata({ title, description, path: '/' }),
+  title: { absolute: title },
+}
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: profile.name,
+  jobTitle: profile.role,
+  url: siteConfig.url,
+  email: `mailto:${siteConfig.email}`,
+  sameAs: [siteConfig.socials.github, siteConfig.socials.linkedin].filter(Boolean),
+  alumniOf: { '@type': 'CollegeOrUniversity', name: education.school },
+  knowsAbout: ['Artificial intelligence', 'Large language models', 'RAG', 'AI agents', 'Generative AI', 'FastAPI', 'Next.js', 'Shopify', 'Pinterest Ads'],
 }
 
 export default function HomePage() {
   return (
     <>
-      <Hero />
-      <TechMarquee />
-      <StatsBar />
-      <TrackRecord limit={3} />
-      <ShowreelSection />
-      <ServicesGrid />
-      <RoboticsSection />
-      <ProjectsSection />
-      <WhyUsSection />
-      <ProcessSection />
-      <BlogPreview />
-      <FaqSection faqs={homeFaqs} />
-      <CTASection />
+      <JsonLd data={[personSchema]} />
+      <PortfolioHero />
+      <WorkIndex />
+      <WebsitesList />
+      <Capabilities />
+      <Experience />
+      <Toolkit />
+      <ContactBlock />
     </>
   )
 }

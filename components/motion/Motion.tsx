@@ -4,7 +4,7 @@ import type { ReactNode, PointerEvent } from 'react'
 
 const EASE = [0.16, 1, 0.3, 1] as const
 
-/** Fades + lifts content into view once, with a slight 3D tilt. */
+/** Fades + lifts content into view once. */
 export function Reveal({
   children,
   delay = 0,
@@ -21,11 +21,10 @@ export function Reveal({
   return (
     <Comp
       className={className}
-      initial={reduce ? false : { opacity: 0, y: 28, rotateX: -12 }}
-      whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
+      initial={reduce ? false : { opacity: 0, y: 18 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-60px' }}
       transition={{ duration: 0.8, delay, ease: EASE }}
-      style={{ transformPerspective: 900, transformOrigin: '50% 0%' }}
     >
       {children}
     </Comp>
@@ -33,7 +32,7 @@ export function Reveal({
 }
 
 /** Card that tilts toward the cursor in 3D and shows a moving spotlight. */
-export function TiltCard({ children, className = '', intensity = 8 }: { children: ReactNode; className?: string; intensity?: number }) {
+export function TiltCard({ children, className = '', intensity = 3 }: { children: ReactNode; className?: string; intensity?: number }) {
   const reduce = useReducedMotion()
   const mx = useMotionValue(0.5)
   const my = useMotionValue(0.5)
@@ -41,7 +40,7 @@ export function TiltCard({ children, className = '', intensity = 8 }: { children
   const ry = useSpring(useTransform(mx, [0, 1], [-intensity, intensity]), { stiffness: 200, damping: 20 })
   const bg = useTransform(
     [mx, my] as never,
-    ([x, y]: number[]) => `radial-gradient(420px circle at ${x * 100}% ${y * 100}%, rgba(232,180,74,0.14), transparent 60%)`,
+    ([x, y]: number[]) => `radial-gradient(420px circle at ${x * 100}% ${y * 100}%, rgba(176,74,38,0.07), transparent 60%)`,
   )
 
   const onMove = (e: PointerEvent<HTMLDivElement>) => {
