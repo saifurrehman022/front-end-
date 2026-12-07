@@ -108,6 +108,10 @@ export const capabilities = [
     desc: 'Schema design, migrations and queries in MySQL, Supabase (Postgres) and MongoDB, with auth, row-level security, backups and the indexes that keep things fast.',
   },
   {
+    title: 'Deployment — RunPod, AWS, Vercel, Railway',
+    desc: 'Getting it live and keeping it up: serverless GPU workers on RunPod, AWS services, frontends on Vercel and APIs and databases on Railway — with custom domains, environment secrets, logging and monitoring.',
+  },
+  {
     title: 'Shopify apps & store setup',
     desc: 'Complete Shopify store setup — theme, products, payments, apps — and custom Shopify apps that automate the parts of running a store that eat your time.',
   },
@@ -179,7 +183,7 @@ export const toolkit = [
   { group: 'Generative media', items: ['ComfyUI', 'LoRA', 'Wan 2.2', 'Qwen Image Edit', 'Text-to-speech', 'Blendshapes', 'TensorRT'] },
   { group: 'Frontend & mobile', items: ['React', 'Next.js', 'React Native', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Shopify'] },
   { group: 'Backend & data', items: ['Python', 'FastAPI', 'Flask', 'PHP', 'REST APIs', 'MySQL', 'Supabase', 'MongoDB', 'Streamlit'] },
-  { group: 'Cloud & growth', items: ['RunPod serverless', 'Vercel', 'Model serving', 'Caching & rate limiting', 'Monitoring', 'Pinterest Ads', 'Video editing with Claude'] },
+  { group: 'Cloud & growth', items: ['RunPod serverless', 'AWS', 'Vercel', 'Railway', 'Model serving', 'Caching & rate limiting', 'Monitoring', 'Pinterest Ads', 'Video editing with Claude'] },
 ]
 
 export const education = {
