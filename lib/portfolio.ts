@@ -5,7 +5,7 @@ export const profile = {
   role: 'AI Engineer & Software Engineer',
   location: 'Pakistan · working remotely worldwide',
   intro:
-    'I build production AI — LLM apps, agents, RAG and generative video pipelines — and the full-stack products around them. Full-time engineer for a Belgium-based company, with 30+ freelance projects shipped for clients across Europe, the US and New Zealand.',
+    'I build production AI — LLM apps, agents, RAG and generative video pipelines — and the full-stack products around them: React websites, React Native apps and FastAPI, Flask or PHP backends. Full-time engineer for a Belgium-based company, with 30+ freelance projects shipped for clients across Europe, the US and New Zealand.',
   available: 'Open to freelance projects and remote roles',
   /** Put your CV in /public (e.g. /public/saif-ur-rehman-cv.pdf) and set the path here to show a download button. */
   cvUrl: '',
@@ -92,8 +92,20 @@ export const capabilities = [
     desc: 'ComfyUI workflows, LoRA training, image-to-video with Wan 2.2 and Qwen Image Edit, deployed as autoscaling GPU APIs on RunPod serverless.',
   },
   {
-    title: 'Full-stack websites & SaaS',
-    desc: '10+ functional websites and web apps built with Next.js, React, TypeScript, FastAPI and Supabase — from landing pages to complete SaaS products on Vercel.',
+    title: 'Websites & web apps with React',
+    desc: '10+ functional websites and web apps built with React, Next.js and TypeScript — from landing pages and business sites to complete SaaS products deployed on Vercel.',
+  },
+  {
+    title: 'Mobile apps with React Native',
+    desc: 'Cross-platform iOS and Android apps in React Native, sharing logic with the web app and connected to the same backend and auth.',
+  },
+  {
+    title: 'Backends & APIs — FastAPI, Flask, PHP',
+    desc: 'REST APIs and backends in Python (FastAPI, Flask) and PHP: authentication, payments, file uploads, background jobs and AI model endpoints, documented and tested with Postman.',
+  },
+  {
+    title: 'Databases — MySQL, Supabase, MongoDB',
+    desc: 'Schema design, migrations and queries in MySQL, Supabase (Postgres) and MongoDB, with auth, row-level security, backups and the indexes that keep things fast.',
   },
   {
     title: 'Shopify apps & store setup',
@@ -104,8 +116,8 @@ export const capabilities = [
     desc: 'Campaign setup, targeting, creatives and conversion tracking for Pinterest ads, tied back to the store or site so you can see what actually sells.',
   },
   {
-    title: 'AI video editing with Claude',
-    desc: 'Editing workflows driven by Claude — scripting, cutting, captioning and repurposing long videos into short clips — faster than a manual timeline.',
+    title: 'Video editing with Claude',
+    desc: 'AI-assisted video editing with Claude: scripts, cuts, captions, b-roll and turning long videos into short clips for Reels, TikTok, Shorts and Pinterest — finished faster than on a manual timeline.',
   },
   {
     title: 'Machine learning & data',
@@ -165,8 +177,9 @@ export const toolkit = [
   { group: 'AI & ML', items: ['Machine learning', 'Deep learning', 'NLP', 'Computer vision', 'LLM fine-tuning', '4-bit quantization', 'LSTM / BiLSTM', 'Recommendation systems'] },
   { group: 'LLMs & agents', items: ['RAG', 'Prompt engineering', 'Multi-agent systems', 'LangChain', 'CrewAI', 'MCP', 'Claude Agent Skills', 'LLaMA', 'Groq', 'FAISS'] },
   { group: 'Generative media', items: ['ComfyUI', 'LoRA', 'Wan 2.2', 'Qwen Image Edit', 'Text-to-speech', 'Blendshapes', 'TensorRT'] },
-  { group: 'Software', items: ['Python', 'TypeScript', 'FastAPI', 'React', 'Next.js', 'Supabase', 'MongoDB', 'Streamlit', 'Shopify'] },
-  { group: 'Cloud & growth', items: ['RunPod serverless', 'Vercel', 'Model serving', 'Caching & rate limiting', 'Monitoring', 'Pinterest Ads'] },
+  { group: 'Frontend & mobile', items: ['React', 'Next.js', 'React Native', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Shopify'] },
+  { group: 'Backend & data', items: ['Python', 'FastAPI', 'Flask', 'PHP', 'REST APIs', 'MySQL', 'Supabase', 'MongoDB', 'Streamlit'] },
+  { group: 'Cloud & growth', items: ['RunPod serverless', 'Vercel', 'Model serving', 'Caching & rate limiting', 'Monitoring', 'Pinterest Ads', 'Video editing with Claude'] },
 ]
 
 export const education = {
